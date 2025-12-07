@@ -22,7 +22,7 @@ from pathlib import Path
 
 # Set Gemini API key directly if not already set
 if 'GEMINI_API_KEY' not in os.environ:
-    os.environ['GEMINI_API_KEY'] = 'AIzaSyD4DKBhHrVDmUQKN4RaSeEuUIoGyN0HmkY'
+    os.environ['GEMINI_API_KEY'] = 'your_api_key'
 
 
 def _load_chatbot_class():
