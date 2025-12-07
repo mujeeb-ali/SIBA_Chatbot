@@ -1,0 +1,52 @@
+{
+  "name": "Assalamualaikum",
+  "created": "2025-11-25T19:28:05.911815",
+  "language": "English",
+  "messages": [
+    {
+      "role": "welcome",
+      "content": "Welcome to Sukkur IBA University Chatbot! 👋\n\nI can help you with:\n• Admissions & Requirements\n• Fee Structure & Scholarships\n• Programs & Courses\n• Hostel & Facilities\n• Contact Information\n\nHow can I assist you today?",
+      "timestamp": "19:24"
+    },
+    {
+      "role": "user",
+      "content": "Assalamualaikum",
+      "timestamp": "19:24"
+    },
+    {
+      "role": "bot",
+      "content": "Wa Alaikum Assalam! 👋<br>How can I assist you today? I'm here to help with any questions you might have about Sukkur IBA University or anything else! 😊",
+      "timestamp": "19:24"
+    },
+    {
+      "role": "user",
+      "content": "ok tell me ",
+      "timestamp": "19:24"
+    },
+    {
+      "role": "bot",
+      "content": "Hello there! 👋 I'm ready to tell you anything you'd like to know!\n\nWhat specifically are you curious about today? Are you interested in:\n\n*   **📚 Admissions at Sukkur IBA?**\n*   **🎓 Our academic programs (like MS/ME/PH.D. programs or undergraduate degrees)?**\n*   **💰 Scholarships and financial aid?**\n*   **🏠 Hostel facilities and charges?**\n*   **💡 Our research and innovation centers like ORIC or TISC?**\n*   **✅ Quality assurance through QEC?**\n*   **Or anything else about Sukkur IBA University?**\n\nJust let me know, and I'll provide you with all the details! 😊",
+      "timestamp": "19:25"
+    },
+    {
+      "role": "user",
+      "content": "ok good",
+      "timestamp": "19:25"
+    },
+    {
+      "role": "bot",
+      "content": "That's great to hear! 😊 I'm glad I could provide you with useful information.\n\nIs there anything else I can help you with regarding Sukkur IBA University, our programs, or any other general questions you might have? Feel free to ask! 📚",
+      "timestamp": "19:25"
+    },
+    {
+      "role": "user",
+      "content": "Who Created You?",
+      "timestamp": "19:28"
+    },
+    {
+      "role": "bot",
+      "content": "I was created by <b>Aizaz and Ahsanullah</b>, who are part of the team here at Sukkur IBA University! 😊\n\nHow can I assist you further today? Perhaps you have questions about our programs, admissions, or campus life? I'm here to help! 📚",
+      "timestamp": "19:28"
+    }
+  ]
+}

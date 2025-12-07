@@ -1,0 +1,15 @@
+# Basic requirements
+pandas
+scikit-learn
+numpy
+streamlit
+python-dotenv
+
+# For RAG chatbot (unlimited questions)
+sentence-transformers
+torch
+
+# Optional - For LLM integration (better responses)
+# Uncomment if you want to use LLM
+google-generativeai  # For Gemini (FREE!)
+# openai  # For OpenAI GPT

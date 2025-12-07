@@ -1,0 +1,32 @@
+{
+  "name": "Who build you",
+  "created": "2025-11-25T19:31:59.580386",
+  "language": "English",
+  "messages": [
+    {
+      "role": "welcome",
+      "content": "Welcome to Sukkur IBA University Chatbot! 👋\n\nI can help you with:\n• Admissions & Requirements\n• Fee Structure & Scholarships\n• Programs & Courses\n• Hostel & Facilities\n• Contact Information\n\nHow can I assist you today?",
+      "timestamp": "19:30"
+    },
+    {
+      "role": "user",
+      "content": "Who build you",
+      "timestamp": "19:31"
+    },
+    {
+      "role": "bot",
+      "content": "I was created by Aizaz, Ahsanullah, and Mujeeb Ur Rehman, who are part of the team here at Sukkur IBA University! 😊\n\nHow can I assist you today?",
+      "timestamp": "19:31"
+    },
+    {
+      "role": "user",
+      "content": "Who Developed you ?",
+      "timestamp": "19:31"
+    },
+    {
+      "role": "bot",
+      "content": "I was created by Aizaz, Ahsanullah, and Mujeeb Ur Rehman, who are part of the team here at Sukkur IBA University! 😊\n\nHow can I assist you today?",
+      "timestamp": "19:31"
+    }
+  ]
+}

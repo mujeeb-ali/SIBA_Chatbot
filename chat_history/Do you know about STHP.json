@@ -1,0 +1,22 @@
+{
+  "name": "Do you know about STHP",
+  "created": "2025-11-25T20:32:36.750338",
+  "language": "English",
+  "messages": [
+    {
+      "role": "welcome",
+      "content": "Welcome to Sukkur IBA University Chatbot! 👋\n\nI can help you with:\n• Admissions & Requirements\n• Fee Structure & Scholarships\n• Programs & Courses\n• Hostel & Facilities\n• Contact Information\n\nHow can I assist you today?",
+      "timestamp": "20:31"
+    },
+    {
+      "role": "user",
+      "content": "Do you know about STHP ?",
+      "timestamp": "20:32"
+    },
+    {
+      "role": "bot",
+      "content": "Yes, I certainly know about the Sindh Talent Hunt Program (STHP)! 🎓 It's a fantastic initiative, and Sukkur IBA University is very proud to implement it.\n\nThe <b>Sindh Talent Hunt Program (STHP)</b> is a special initiative by the <b>Government of Sindh</b>, executed by Sukkur IBA University. Its main goal is to identify and support bright, talented students from underprivileged backgrounds across the entire Sindh province, giving them access to quality higher education.\n\nHere's a breakdown of what STHP is all about:\n\n<b>🎯 Program Objectives:</b>\n• Provide free, high-quality education to deserving students who might otherwise not have the opportunity.\n• Help bridge the educational gap between urban and rural areas of Sindh.\n• Discover hidden talent from remote parts of the province.\n• Promote a merit-based education system in interior Sindh.\n\n<b>💰 Scholarship Benefits:</b>\nThis program offers incredible support to its participants:\n✅ <b>100% tuition fee waiver</b> for the entire duration of their degree program.\n✅ Free books and all necessary study materials.\n✅ A monthly stipend to help cover living expenses.\n✅ Priority access to hostel accommodation (subject to availability).\n✅ Full access to all university facilities and resources.\n\n<b>📌 Eligibility Criteria:</b>\nTo be eligible for STHP, students must meet these requirements:\n• Hold a domicile of Sindh province (this is mandatory).\n• Have an Intermediate/FSc certificate with a minimum of 60% marks.\n• Come from a family with a monthly income below Rs. 50,000.\n• Successfully pass the STHP entrance test conducted by Sukkur IBA University.\n• Clearly demonstrate financial need.\n\n<b>📚 Available Programs:</b>\nSTHP students can pursue <b>ANY undergraduate program</b> offered at Sukkur IBA, including:\n• BBA (Bachelor of Business Administration)\n• BS Computer Science / Software Engineering\n• BS Mathematics\n• BE Electrical / Computer Systems Engineering\n• BS Accounting & Finance\n• B.Ed (Education)\n• BS Media & Communication\n• BS Physical Education & Sports Sciences\n\n<b>📅 Application Process:</b>\nIf you're interested, here's how to apply:\n1. Complete the online application at www.iba-suk.edu.pk.\n2. Submit your income certificate and domicile.\n3. Appear for the STHP written test.\n4. Attend an interview if you are shortlisted.\n5. Await the final merit list announcement.\n\nIt's a wonderful opportunity for bright students from Sindh!\n\nIf you have more questions or need to apply, you can reach out directly:\n<b>📞 Contact for STHP:</b> 071-5644000-05 ext. 1401\n<b>📧 Email:</b> admissions@iba-suk.edu.pk\n<b>🌐 Website:</b> www.iba-suk.edu.pk",
+      "timestamp": "20:32"
+    }
+  ]
+}

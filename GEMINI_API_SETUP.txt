@@ -1,0 +1,45 @@
+# Google Gemini API Configuration
+# Get your FREE API key from: https://makersuite.google.com/app/apikey
+
+# OPTION 1: Set environment variable (Recommended for production)
+# export GEMINI_API_KEY="your-api-key-here"  # Linux/Mac
+# $env:GEMINI_API_KEY="your-api-key-here"   # Windows PowerShell
+
+# OPTION 2: Set in Python code (for testing)
+# import os
+# os.environ['GEMINI_API_KEY'] = "your-api-key-here"
+
+# OPTION 3: Create .env file (recommended for development)
+# Create a .env file in project root with:
+# GEMINI_API_KEY=your-api-key-here
+
+# Then load in your code:
+# from dotenv import load_dotenv
+# load_dotenv()
+
+# OPTION 4: Direct pass to chatbot (quick test)
+# bot = UniversityChatbot(csv_path, gemini_api_key="your-key")
+
+# ============================================================
+# HOW TO GET FREE API KEY:
+# ============================================================
+# 1. Visit: https://makersuite.google.com/app/apikey
+# 2. Sign in with Google account
+# 3. Click "Create API Key"
+# 4. Copy the key
+# 5. Use one of the options above
+
+# ============================================================
+# QUICK START (Testing):
+# ============================================================
+# 1. Get API key from above URL
+# 2. Run: $env:GEMINI_API_KEY="paste-your-key-here"
+# 3. Run: streamlit run app/streamlit_app.py
+# 4. Enjoy unlimited questions with LLM! 🎉
+
+# ============================================================
+# FREE TIER LIMITS:
+# ============================================================
+# - 60 requests per minute
+# - Perfect for chatbot usage!
+# - No credit card required

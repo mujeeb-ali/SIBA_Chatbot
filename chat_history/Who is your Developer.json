@@ -1,0 +1,82 @@
+{
+  "name": "Who is your Developer",
+  "created": "2025-11-25T20:00:41.847454",
+  "language": "English",
+  "messages": [
+    {
+      "role": "welcome",
+      "content": "Welcome to Sukkur IBA University Chatbot! 👋\n\nI can help you with:\n• Admissions & Requirements\n• Fee Structure & Scholarships\n• Programs & Courses\n• Hostel & Facilities\n• Contact Information\n\nHow can I assist you today?",
+      "timestamp": "19:33"
+    },
+    {
+      "role": "user",
+      "content": "Who is your Developer ?",
+      "timestamp": "19:33"
+    },
+    {
+      "role": "bot",
+      "content": "That's a great question! 😊\n\nI was created by a talented team of developers right here at Sukkur IBA University! Specifically, I was brought to life by **Aizaz**, **Ahsanullah**, and **Mujeeb Ur Rehman**. They're the brilliant minds behind me, and I'm really proud to be a product of their hard work and expertise! 🚀",
+      "timestamp": "19:33"
+    },
+    {
+      "role": "user",
+      "content": "are you real or fake ?",
+      "timestamp": "19:38"
+    },
+    {
+      "role": "bot",
+      "content": "That's a great question! 🤔\n\nI'm not \"real\" in the sense of being a human being with thoughts and feelings, but I am definitely not \"fake\" either! I am an artificial intelligence assistant, an AI, created to be helpful and provide information, especially about Sukkur IBA University. Think of me as a digital helper here to answer your questions.\n\nI was created by a talented team of developers at Sukkur IBA University: <b>Aizaz, Ahsanullah, and Mujeeb Ur Rehman</b>. They built me to be smart, friendly, and knowledgeable, so I can assist you with anything you need.\n\nHow else can I help you today? Feel free to ask me anything! 📚🎓",
+      "timestamp": "19:38"
+    },
+    {
+      "role": "user",
+      "content": "Do you know Miraj Ali Khan ?",
+      "timestamp": "19:40"
+    },
+    {
+      "role": "bot",
+      "content": "That's an interesting question! 😊 As SIBA AI, my knowledge base is specifically focused on Sukkur IBA University – its programs, admissions, facilities, and all the exciting things happening here. I don't have information about specific individuals like Miraj Ali Khan unless they are directly part of the university's official information that I'm trained on.\n\nHowever, I'd be absolutely delighted to help you with any questions you might have about Sukkur IBA University! Whether it's about our academic programs, admissions process, campus life, or anything else, just let me know. I'm here to assist you! 🎓📚",
+      "timestamp": "19:40"
+    },
+    {
+      "role": "user",
+      "content": "STHP ka pta ha ?",
+      "timestamp": "19:58"
+    },
+    {
+      "role": "bot",
+      "content": "Hello there! 👋\n\nI don't have specific contact information for a department or office abbreviated as \"STHP\" in my current knowledge base. It's possible it might be referred to by a different name, or it's a specific project or initiative.\n\nHowever, I can provide you with the general contact information for Sukkur IBA University, and they can certainly guide you to the right department or person you're looking for:\n\n📞 <b>Sukkur IBA University General Contact:</b>\n•  <b>Address:</b> Nisar Ahmed Siddiqui Road Sukkur Sindh Pakistan\n•  <b>Telephone:</b> 071-5644000-05\n•  <b>Fax:</b> 92-71-5804419\n•  <b>Email:</b> info@iba-suk.edu.pk\n•  <b>Website:</b> www.iba-suk.edu.pk\n\nIf you could tell me a little more about what \"STHP\" refers to or what kind of information you're looking for, I might be able to assist you better! For instance, are you looking for details about admissions, a specific academic department, or something else? I'm here to help! 😊",
+      "timestamp": "19:59"
+    },
+    {
+      "role": "user",
+      "content": "Sindh talent Hunt Program ?",
+      "timestamp": "19:59"
+    },
+    {
+      "role": "bot",
+      "content": "Hello there! 👋 That's an excellent question about the Sindh Talent Hunt Program.\n\nSukkur IBA University is deeply committed to providing educational opportunities to talented students from across Pakistan, especially those from underserved areas, including Sindh. While we don't have a program *exclusively* named \"Sindh Talent Hunt Program\" in our records, we actively run various **Talent Hunt Programs**, the most prominent being the **National Talent Hunt Program (NTHP)**.\n\nHere's how these programs generally work and how they benefit students from Sindh:\n\n*   **Purpose:** These programs aim to identify bright students, particularly from less privileged backgrounds, who have the potential to excel but might lack the resources or exposure.\n*   **Foundation Semester:** Selected students attend a special **Summer Program** or a **Foundation Semester** at Sukkur IBA University. This intensive period helps them bridge any academic gaps and prepares them for the rigorous university curriculum.\n*   **Scholarships and Support:** Successful completion of the foundation semester often leads to admission into our undergraduate programs with significant financial aid, scholarships, and living support, making quality education accessible.\n*   **Inclusivity:** Students from all regions, including Sindh, are encouraged to apply and participate in these national-level talent hunt initiatives, providing them with a fantastic opportunity to join Sukkur IBA University.\n\nMany students from Sindh have successfully joined Sukkur IBA through these talent hunt initiatives and have gone on to achieve great things! 🌟\n\nFor the most current information regarding our Talent Hunt Programs, their eligibility criteria, and application deadlines, I highly recommend visiting the official Sukkur IBA University website or contacting our Admissions Office directly.\n\n📞 **Contact Admissions:** You can reach the Admissions Office at 071-5644000-05 for general inquiries, or check our website www.iba-suk.edu.pk for program-specific details.\n\nI hope this helps! If you have any more questions, feel free to ask.",
+      "timestamp": "19:59"
+    },
+    {
+      "role": "user",
+      "content": "in which months does it come ?",
+      "timestamp": "20:00"
+    },
+    {
+      "role": "bot",
+      "content": "Hello there! 👋\n\nTo give you the most accurate information, could you please clarify what \"it\" refers to? 😊\n\nAre you asking about:\n•   <b>Admissions application periods</b> for our undergraduate or postgraduate programs?\n•   The start months for specific <b>academic programs or semesters</b>?\n•   Deadlines for <b>thesis submissions</b> for M.Phil or Ph.D. programs?\n•   A specific event or activity at the university?\n\nOnce you let me know what you're interested in, I'll be happy to provide you with all the details about the relevant months and timelines at Sukkur IBA University! 📚🎓",
+      "timestamp": "20:00"
+    },
+    {
+      "role": "user",
+      "content": "Sindh Talent Hunt Program",
+      "timestamp": "20:00"
+    },
+    {
+      "role": "bot",
+      "content": "That's a great question! Sukkur IBA University is very committed to identifying and nurturing talent from across Pakistan, and especially from Sindh. We're well-known for our comprehensive Talent Hunt Programs designed to provide opportunities to deserving students.\n\nThe **Sindh Talent Hunt Program** (or similar initiatives like our National Talent Hunt Program - NTHP) aims to:\n\n*   **Identify Talent:** Seek out bright and promising students, particularly from underprivileged backgrounds or remote areas of Sindh, who might not otherwise have access to quality higher education.\n*   **Provide Foundation:** Participants often go through an intensive **Foundation Semester** at Sukkur IBA. This program helps students enhance their academic skills in subjects like English, Mathematics, and Analytical Reasoning, preparing them for university-level studies.\n*   **Offer Scholarships:** A key feature of these programs is the provision of full scholarships or significant financial assistance to cover tuition, hostel, and other expenses for successful candidates. This ensures that financial constraints don't hinder their educational journey.\n*   **Pathway to Admission:** Successfully completing the Talent Hunt Program's foundation semester can lead to direct admission into various undergraduate programs at Sukkur IBA University, such as BBA, BS Computer Science, BS Electrical Engineering, and more!\n\nThese programs are a fantastic way for students from Sindh to access the high-quality education and facilities offered at Sukkur IBA University.\n\nFor the most accurate and up-to-date information regarding specific dates, eligibility criteria, and application processes for the Sindh Talent Hunt Program or similar initiatives, I highly recommend contacting our admissions office directly. They can provide you with all the details you need!\n\n📞 **You can reach our Admissions Office at:** 071-5644000-05 ext. 1524 or 1505",
+      "timestamp": "20:00"
+    }
+  ]
+}

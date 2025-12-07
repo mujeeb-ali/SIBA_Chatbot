@@ -1,0 +1,32 @@
+{
+  "name": "Salam",
+  "created": "2025-11-25T19:12:33.713808",
+  "language": "English",
+  "messages": [
+    {
+      "role": "welcome",
+      "content": "Welcome to Sukkur IBA University Chatbot! 👋\n\nI can help you with:\n• Admissions & Requirements\n• Fee Structure & Scholarships\n• Programs & Courses\n• Hostel & Facilities\n• Contact Information\n\nHow can I assist you today?",
+      "timestamp": "19:12"
+    },
+    {
+      "role": "user",
+      "content": "hi",
+      "timestamp": "19:12"
+    },
+    {
+      "role": "bot",
+      "content": "Hello there! 👋 How can I assist you today? Feel free to ask me anything about Sukkur IBA University or any general questions you might have. I'm here to help!",
+      "timestamp": "19:12"
+    },
+    {
+      "role": "user",
+      "content": "kesy ho",
+      "timestamp": "19:12"
+    },
+    {
+      "role": "bot",
+      "content": "Hello! I'm doing great, thank you for asking! 😊 I'm always ready and happy to help you with any questions you might have about Sukkur IBA University or anything else!\n\nHow can I assist you today? Whether it's about admissions, programs, campus life, or general advice, just let me know! ✨",
+      "timestamp": "19:12"
+    }
+  ]
+}
