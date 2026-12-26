@@ -1,6 +1,22 @@
+<img src=".github/readme-banner.svg" width="100%" alt="SIBA AI · Python, Streamlit, Gemini">
+
 # SIBA AI · Sukkur IBA University chatbot
 
 A student project that answers questions about admissions, fees, scholarships and campus services. It combines local FAQ matching and document retrieval with Google Gemini. Try it in a Streamlit chat window or in a terminal.
+
+## How a question gets an answer
+
+The web and command-line interfaces provide two ways to ask a question. The answer can draw on local reference material and, when configured, Gemini.
+
+```mermaid
+flowchart LR
+A[Streamlit] --> C[Question processing]
+B[Command line] --> C
+C --> D[Local FAQ and documents]
+D --> E[Answer]
+D --> F[Gemini]
+F --> E
+```
 
 ## Run locally
 
