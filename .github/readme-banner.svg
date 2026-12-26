@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216">
+<title>SIBA AI — University chatbot</title>
+<defs><linearGradient id="bg"><stop stop-color="#091524"/><stop offset="1" stop-color="#172d44"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.35" fill="#55edd1" opacity=".24"/></pattern></defs>
+<rect width="960" height="216" rx="20" fill="url(#bg)"/><rect x="628" width="332" height="216" rx="20" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#55edd1"><text x="38" y="45" letter-spacing="3" font-size="16">UNIVERSITY CHATBOT</text>
+<text x="35" y="112" fill="#f6fbff" font-size="47" font-weight="700">SIBA AI</text>
+<rect x="38" y="144" width="106" height="39" rx="10" fill="#55edd1" fill-opacity=".09" stroke="#55edd1" stroke-opacity=".38"/><text x="91" y="170" text-anchor="middle" font-size="18" font-weight="600">Python</text>
+<rect x="156" y="144" width="139" height="39" rx="10" fill="#55edd1" fill-opacity=".09" stroke="#55edd1" stroke-opacity=".38"/><text x="225.5" y="170" text-anchor="middle" font-size="18" font-weight="600">Streamlit</text>
+<rect x="307" y="144" width="106" height="39" rx="10" fill="#55edd1" fill-opacity=".09" stroke="#55edd1" stroke-opacity=".38"/><text x="360" y="170" text-anchor="middle" font-size="18" font-weight="600">Gemini</text>
+<g transform="translate(794 108)" stroke="#55edd1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-74-52H46Q64-52 64-34V16Q64 32 46 32H-21L-54 59V32H-74ZM-46-22H36M-46 4H6"/></g></g></svg>
